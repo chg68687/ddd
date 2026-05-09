@@ -1,0 +1,207 @@
+/*
+ * an-dark.css
+ * 119安扬 - 全局暗黑模式样式
+ * 通过 html[data-an-theme='dark'] 选择器控制
+ */
+
+/* ===== 基础重置 ===== */
+[data-an-theme='dark'],
+[data-an-theme='dark'] body {
+    background-color: #0f0f1a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ===== anIndex 首页 ===== */
+[data-an-theme='dark'] .an-features-section {
+    background: #1a1a2e !important;
+}
+[data-an-theme='dark'] .an-feature-card {
+    background: #1e1e3a !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5) !important;
+}
+[data-an-theme='dark'] .an-feature-title {
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .an-feature-desc {
+    color: #aaa !important;
+}
+[data-an-theme='dark'] .an-about-section {
+    background: #13132a !important;
+}
+[data-an-theme='dark'] .an-section-title {
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .an-about-desc {
+    color: #aaa !important;
+}
+[data-an-theme='dark'] .an-index-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== anAdmin 管理后台 ===== */
+[data-an-theme='dark'] .an-admin-layout {
+    background: #0a0a18 !important;
+}
+[data-an-theme='dark'] .an-header {
+    background: #1a1a2e !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5) !important;
+}
+[data-an-theme='dark'] .an-header .el-breadcrumb__inner,
+[data-an-theme='dark'] .an-header .el-breadcrumb__separator {
+    color: #aaa !important;
+}
+[data-an-theme='dark'] .an-collapse-btn {
+    color: #aaa !important;
+}
+[data-an-theme='dark'] .an-main-content {
+    background: #0a0a18 !important;
+}
+
+/* ===== 通用卡片/面板 ===== */
+[data-an-theme='dark'] .an-section {
+    background: rgba(30, 30, 60, 0.95) !important;
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .an-section-title {
+    color: #e0e0e0 !important;
+}
+
+/* ===== anShouye 商城首页 ===== */
+[data-an-theme='dark'] .an-shouye-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== ancard 购物车 ===== */
+[data-an-theme='dark'] .an-cart-page {
+    background: #0f0f1a !important;
+}
+[data-an-theme='dark'] .an-cart-table,
+[data-an-theme='dark'] .an-cart-summary {
+    background: #1e1e3a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ===== ProductManager 商品管理 ===== */
+[data-an-theme='dark'] .an-product-page {
+    background: #0f0f1a !important;
+}
+[data-an-theme='dark'] .an-product-card,
+[data-an-theme='dark'] .an-form-card {
+    background: #1e1e3a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ===== AnNav 个人导航 ===== */
+[data-an-theme='dark'] .an-nav-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== AnTodo ===== */
+[data-an-theme='dark'] .an-todo-page {
+    background: #0f0f1a !important;
+}
+[data-an-theme='dark'] .an-todo-item {
+    background: #1e1e3a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ===== Anfirst 计数器 ===== */
+[data-an-theme='dark'] .an-first-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== AnRef ===== */
+[data-an-theme='dark'] .an-ref-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== anCombined 组合页 ===== */
+[data-an-theme='dark'] .an-combined-page {
+    background: #0f0f1a !important;
+}
+
+/* ===== Page1/2/3 ===== */
+[data-an-theme='dark'] .an-page {
+    background: #0f0f1a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ===== ElementPlus 组件暗黑适配 ===== */
+[data-an-theme='dark'] .el-card {
+    background: #1e1e3a !important;
+    border-color: rgba(255,255,255,0.1) !important;
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .el-card .el-card__header {
+    border-color: rgba(255,255,255,0.1) !important;
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .el-table {
+    background: #1e1e3a !important;
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .el-table th,
+[data-an-theme='dark'] .el-table tr {
+    background: #1e1e3a !important;
+}
+[data-an-theme='dark'] .el-table td,
+[data-an-theme='dark'] .el-table th.el-table__cell {
+    border-color: rgba(255,255,255,0.08) !important;
+}
+[data-an-theme='dark'] .el-table--striped .el-table__body tr.el-table__row--striped td {
+    background: #252545 !important;
+}
+[data-an-theme='dark'] .el-input__wrapper {
+    background: #252545 !important;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.15) inset !important;
+}
+[data-an-theme='dark'] .el-input__inner {
+    color: #e0e0e0 !important;
+    background: transparent !important;
+}
+[data-an-theme='dark'] .el-select .el-input__wrapper {
+    background: #252545 !important;
+}
+[data-an-theme='dark'] .el-form-item__label {
+    color: #ccc !important;
+}
+[data-an-theme='dark'] .el-dialog {
+    background: #1e1e3a !important;
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .el-dialog__title {
+    color: #e0e0e0 !important;
+}
+[data-an-theme='dark'] .el-pagination {
+    color: #ccc !important;
+}
+[data-an-theme='dark'] .el-pagination .btn-prev,
+[data-an-theme='dark'] .el-pagination .btn-next,
+[data-an-theme='dark'] .el-pager li {
+    background: #252545 !important;
+    color: #ccc !important;
+}
+
+/* ===== 全局文字颜色兜底 ===== */
+[data-an-theme='dark'] h1,
+[data-an-theme='dark'] h2,
+[data-an-theme='dark'] h3,
+[data-an-theme='dark'] h4,
+[data-an-theme='dark'] p,
+[data-an-theme='dark'] span,
+[data-an-theme='dark'] li {
+    color: inherit;
+}
+
+/* ===== 滚动条暗色 ===== */
+[data-an-theme='dark'] ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+[data-an-theme='dark'] ::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+[data-an-theme='dark'] ::-webkit-scrollbar-thumb {
+    background: #444466;
+    border-radius: 3px;
+}

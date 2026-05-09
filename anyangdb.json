@@ -1,0 +1,104 @@
+{
+  "goods": [
+    {
+      "id": 1,
+      "name": "Free今年可能就son 适用华为nova14手机壳",
+      "price": 46.55,
+      "image": "1.jpg",
+      "sales": "2万+",
+      "tag": "自营",
+      "discount": "京东支付已预减¥2.45"
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15 Pro Max 256GB",
+      "price": 9999,
+      "image": "2.jpg",
+      "sales": "10万+",
+      "tag": "自",
+      "discount": "限时优惠¥500"
+    },
+    {
+      "id": 3,
+      "name": "小米14 Ultra 16GB+512GB",
+      "price": 6499,
+      "image": "3.jpg",
+      "sales": "5万+",
+      "tag": "自营",
+      "discount": "以旧换新最高补贴¥1000"
+    },
+    {
+      "id": 4,
+      "name": "华为Mate 60 Pro 12GB+512GB",
+      "price": 6999,
+      "image": "4.jpg",
+      "sales": "8万+",
+      "tag": "自营",
+      "discount": "12期免息"
+    },
+    {
+      "id": 5,
+      "name": "OPPO Find X7 Ultra 16GB+512GB",
+      "price": 5999,
+      "image": "5.jpg",
+      "sales": "3万+",
+      "tag": "自营",
+      "discount": "赠蓝牙耳机"
+    },
+    {
+      "id": 6,
+      "name": "vivo X100 Pro 16GB+512GB",
+      "price": 5499,
+      "image": "6.jpg",
+      "sales": "4万+",
+      "tag": "自营",
+      "discount": "晒单返¥100"
+    },
+    {
+      "id": 7,
+      "name": "荣耀Magic6 Pro 16GB+512GB",
+      "price": 5699,
+      "image": "7.jpg",
+      "sales": "2万+",
+      "tag": "自营",
+      "discount": "碎屏险5折"
+    },
+    {
+      "id": 8,
+      "name": "一加12 16GB+512GB",
+      "price": 4799,
+      "image": "8.jpg",
+      "sales": "1万+",
+      "tag": "自营",
+      "discount": "学生价再减¥200"
+    },
+    {
+      "id": 9,
+      "name": "Redmi K70 Pro 16GB+512GB",
+      "price": 3799,
+      "image": "9.jpg",
+      "sales": "6万+",
+      "tag": "自营",
+      "discount": "限时秒杀"
+    },
+    {
+      "id": 10,
+      "name": "真我GT5 Pro 16GB+512GB",
+      "price": 4299,
+      "image": "10.jpg",
+      "sales": "1.5万+",
+      "tag": "自营",
+      "discount": "赠手机壳+膜"
+    },
+    {
+      "name": "PK",
+      "price": 3,
+      "sales": "2",
+      "image": "1.jpg",
+      "tag": "自营",
+      "discountInfo": "",
+      "id": 11
+    }
+  ],
+  "users": []
+}
